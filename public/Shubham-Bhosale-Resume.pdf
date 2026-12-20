@@ -1,0 +1,94 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 5623 >>
+stream
+0.68 0.52 0.26 RG 1.2 w 50.00 799.89 m 545.28 799.89 l S
+BT /F2 29 Tf 0.11 0.11 0.12 rg 0.4 Tc 1 0 0 1 50.00 765.89 Tm (SHUBHAM BHOSALE) Tj ET
+BT /F1 9.5 Tf 0.68 0.52 0.26 rg 2.2 Tc 1 0 0 1 50.00 745.89 Tm (JAVA BACKEND ENGINEER) Tj ET
+BT /F1 8.4 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 728.89 Tm (Pune, India  |  hello@shubhambhosale.dev) Tj ET
+BT /F1 8.4 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 716.89 Tm (github.com/bshubham13  |  linkedin.com/in/shubham-bhosale-java) Tj ET
+0.82 0.77 0.66 RG 0.6 w 50.00 699.89 m 545.28 699.89 l S
+BT /F2 8.6 Tf 0.68 0.52 0.26 rg 1.8 Tc 1 0 0 1 50.00 673.89 Tm (PROFILE) Tj ET
+0.68 0.52 0.26 RG 0.9 w 50.00 667.89 m 92.00 667.89 l S
+BT /F1 9.4 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 652.89 Tm (I build secure backend systems - from legacy Spring applications to modern Spring Boot products.) Tj ET
+BT /F1 9.4 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 639.69 Tm (My work sits in production environments where behaviour must be preserved, security findings) Tj ET
+BT /F1 9.4 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 626.49 Tm (must be closed properly, and changes must remain understandable to the next engineer.) Tj ET
+BT /F2 8.6 Tf 0.68 0.52 0.26 rg 1.8 Tc 1 0 0 1 50.00 587.29 Tm (CORE SKILLS) Tj ET
+0.68 0.52 0.26 RG 0.9 w 50.00 581.29 m 92.00 581.29 l S
+BT /F2 9 Tf 0.11 0.11 0.12 rg 0 Tc 1 0 0 1 50.00 566.29 Tm (Languages) Tj ET
+BT /F1 9 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 150.00 566.29 Tm (Java, TypeScript, SQL) Tj ET
+BT /F2 9 Tf 0.11 0.11 0.12 rg 0 Tc 1 0 0 1 50.00 552.79 Tm (Backend) Tj ET
+BT /F1 9 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 150.00 552.79 Tm (Spring Boot, Spring, REST APIs, Flyway) Tj ET
+BT /F2 9 Tf 0.11 0.11 0.12 rg 0 Tc 1 0 0 1 50.00 539.29 Tm (Data & Interface) Tj ET
+BT /F1 9 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 150.00 539.29 Tm (MySQL, React) Tj ET
+BT /F2 9 Tf 0.11 0.11 0.12 rg 0 Tc 1 0 0 1 50.00 525.79 Tm (Security) Tj ET
+BT /F1 9 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 150.00 525.79 Tm (SCA and dependency remediation, authentication design, input validation) Tj ET
+BT /F2 9 Tf 0.11 0.11 0.12 rg 0 Tc 1 0 0 1 50.00 512.29 Tm (Tooling) Tj ET
+BT /F1 9 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 150.00 512.29 Tm (Git, GitHub, Docker basics, Maven) Tj ET
+BT /F2 8.6 Tf 0.68 0.52 0.26 rg 1.8 Tc 1 0 0 1 50.00 472.79 Tm (EXPERIENCE) Tj ET
+0.68 0.52 0.26 RG 0.9 w 50.00 466.79 m 92.00 466.79 l S
+BT /F2 11 Tf 0.11 0.11 0.12 rg 0 Tc 1 0 0 1 50.00 451.79 Tm (Software Engineer - Java Backend) Tj ET
+BT /F3 8.8 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 438.79 Tm (Enterprise production systems  |  Pune, India) Tj ET
+BT /F2 9.2 Tf 0.68 0.52 0.26 rg 0 Tc 1 0 0 1 50.00 422.79 Tm (-) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 422.79 Tm (Build and enhance backend services and business logic on large retirement-domain production) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 410.59 Tm (systems.) Tj ET
+BT /F2 9.2 Tf 0.68 0.52 0.26 rg 0 Tc 1 0 0 1 50.00 396.09 Tm (-) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 396.09 Tm (Own security remediation epics: dependency and SCA findings, authentication design, and) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 383.89 Tm (input validation across service boundaries.) Tj ET
+BT /F2 9.2 Tf 0.68 0.52 0.26 rg 0 Tc 1 0 0 1 50.00 369.39 Tm (-) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 369.39 Tm (Modernize legacy Spring and XML configuration toward Spring Boot conventions while) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 357.19 Tm (protecting existing production behaviour.) Tj ET
+BT /F2 9.2 Tf 0.68 0.52 0.26 rg 0 Tc 1 0 0 1 50.00 342.69 Tm (-) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 342.69 Tm (Debug and improve code in mature codebases where reliability matters more than novelty.) Tj ET
+BT /F2 8.6 Tf 0.68 0.52 0.26 rg 1.8 Tc 1 0 0 1 50.00 302.19 Tm (SELECTED PROJECT) Tj ET
+0.68 0.52 0.26 RG 0.9 w 50.00 296.19 m 92.00 296.19 l S
+BT /F2 11 Tf 0.11 0.11 0.12 rg 0 Tc 1 0 0 1 50.00 281.19 Tm (PaisaSync - personal finance, reconciled) Tj ET
+BT /F3 8.8 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 268.19 Tm (Java 21, Spring Boot 3.4.5, MySQL 8, Flyway, React 19, TypeScript, native Android \(Java\)) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 252.19 Tm (A personal finance system built around one rule: money is never a floating-point number. Every) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 239.39 Tm (rupee is stored as integer paise and every transaction is classified as an expense, income,) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 226.59 Tm (transfer, or loan.) Tj ET
+BT /F2 9.2 Tf 0.68 0.52 0.26 rg 0 Tc 1 0 0 1 50.00 213.79 Tm (-) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 213.79 Tm (Integer paise throughout; four-way transaction classification; budgets and analytics.) Tj ET
+BT /F2 9.2 Tf 0.68 0.52 0.26 rg 0 Tc 1 0 0 1 50.00 199.29 Tm (-) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 199.29 Tm (CSV/JSON export, backup and restore, and bank CSV import with duplicate protection.) Tj ET
+BT /F2 9.2 Tf 0.68 0.52 0.26 rg 0 Tc 1 0 0 1 50.00 184.79 Tm (-) Tj ET
+BT /F1 9.2 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 62.00 184.79 Tm (132-test native Android suite covering the money-touching client flows.) Tj ET
+BT /F3 9.2 Tf 0.68 0.52 0.26 rg 0 Tc 1 0 0 1 50.00 166.29 Tm (Security is a default, not a sprint. Prefer boring, maintainable systems.) Tj ET
+0.82 0.77 0.66 RG 0.6 w 50.00 62.00 m 545.28 62.00 l S
+BT /F1 7.6 Tf 0.38 0.37 0.35 rg 0 Tc 1 0 0 1 50.00 48.00 Tm (Shubham Bhosale  |  Java Backend Engineer  |  Pune, India  |  Available for product-based backend roles) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000273 00000 n 
+0000000370 00000 n 
+0000000472 00000 n 
+0000000577 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+6252
+%%EOF

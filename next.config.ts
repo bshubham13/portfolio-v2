@@ -27,7 +27,12 @@ const nextConfig: NextConfig = {
   turbopack: {
     rules: {
       "*.{jsx,tsx}": {
-        condition: { not: 'foreign' },
+        condition: {
+          all: [
+            { not: 'foreign' },
+            { not: { path: /components\/portfolio\/HeroScene\.tsx$/ } },
+          ],
+        },
         loaders: [require.resolve('@ideavo/webpack-tagger')],
       },
     },
