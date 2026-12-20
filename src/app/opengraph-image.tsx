@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+export const dynamic = 'force-static';
 
 export const alt =
   "Shubham Bhosale — Java Backend Engineer. Secure backend systems, from legacy Spring to modern Spring Boot.";
