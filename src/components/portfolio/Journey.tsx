@@ -73,11 +73,19 @@ export default function Journey() {
       className={`relative overflow-clip ${isReduced ? "py-24 md:py-32" : "lg:h-[380vh]"}`}
     >
       <div
-        className="pointer-events-none absolute inset-0 system-grid opacity-50"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(16,20,30,0.78),rgba(11,14,22,0.55)_40%,rgba(16,20,30,0.78))]"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute left-[62%] top-1/3 h-[540px] w-[540px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(124,232,212,0.1),transparent_66%)] blur-2xl"
+        className="pointer-events-none absolute inset-0 system-grid opacity-70"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute left-[62%] top-1/3 h-[640px] w-[640px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(124,232,212,0.17),transparent_66%)] blur-2xl"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute left-[10%] top-[62%] h-[440px] w-[440px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(214,176,115,0.14),transparent_68%)] blur-2xl"
         aria-hidden="true"
       />
 
