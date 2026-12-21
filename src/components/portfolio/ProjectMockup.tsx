@@ -74,7 +74,7 @@ export default function ProjectMockup() {
         max={4}
         className="glass relative z-10 rounded-[28px] p-2 md:p-2.5"
       >
-        <div className="overflow-hidden rounded-[21px] border border-white/[0.06] bg-[#06090d]">
+        <div className="overflow-hidden rounded-[21px] border border-white/[0.06] bg-[#0a0c12]">
           <div className="flex h-9 items-center gap-2 border-b border-white/[0.06] bg-white/[0.02] px-3">
             <div className="flex items-center gap-1.5">
               <span className="h-1.5 w-1.5 rounded-full bg-[#d98b6a]/70" />

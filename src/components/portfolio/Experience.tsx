@@ -68,10 +68,10 @@ export default function Experience() {
     <section
       id="experience"
       ref={sectionRef}
-      className="relative overflow-hidden py-28 md:py-40"
+      className="relative overflow-clip py-28 md:py-40"
     >
       <div
-        className="pointer-events-none absolute right-0 top-1/4 h-[460px] w-[460px] translate-x-1/3 rounded-full bg-[radial-gradient(circle,rgba(201,163,91,0.08),transparent_68%)] blur-2xl"
+        className="pointer-events-none absolute right-0 top-1/4 h-[460px] w-[460px] translate-x-1/3 rounded-full bg-[radial-gradient(circle,rgba(214,176,115,0.13),transparent_68%)] blur-2xl"
         aria-hidden="true"
       />
 
@@ -80,7 +80,7 @@ export default function Experience() {
           <div className="lg:col-span-4">
             <div className="lg:sticky lg:top-32">
               <SectionHeading
-                index="04"
+                index="05"
                 label="Experience"
                 title={
                   <>
@@ -133,7 +133,7 @@ export default function Experience() {
               </div>
 
               <div
-                className="absolute -left-[5px] top-2 grid h-[11px] w-[11px] place-items-center rounded-full border border-gold/50 bg-[#050609]"
+                className="absolute -left-[5px] top-2 grid h-[11px] w-[11px] place-items-center rounded-full border border-gold/50 bg-[#06070b]"
                 aria-hidden="true"
               >
                 <span className="h-1.5 w-1.5 rounded-full bg-gold-bright shadow-[0_0_12px_2px_rgba(201,163,91,0.6)]" />
@@ -219,7 +219,7 @@ export default function Experience() {
                     <div className="relative grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4">
                       {experience.track.map((step, index) => (
                         <div key={step} className="track-node">
-                          <span className="grid h-[23px] w-[23px] place-items-center rounded-full border border-gold/30 bg-[#080b0f] font-mono text-[8px] text-gold-bright">
+                          <span className="grid h-[23px] w-[23px] place-items-center rounded-full border border-gold/30 bg-[#0a0c12] font-mono text-[8px] text-gold-bright">
                             0{index + 1}
                           </span>
                           <p className="mt-2.5 text-[11px] leading-snug text-ink-soft">

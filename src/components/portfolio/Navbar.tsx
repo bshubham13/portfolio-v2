@@ -5,7 +5,15 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Download, Menu, X } from "lucide-react";
 import { navItems, profile } from "@/lib/site";
 
-const sectionIds = ["home", "about", "work", "skills", "experience", "contact"];
+const sectionIds = [
+  "home",
+  "system",
+  "journey",
+  "work",
+  "craft",
+  "experience",
+  "contact",
+];
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -163,7 +171,7 @@ export default function Navbar() {
               type="button"
               aria-label="Close menu"
               onClick={() => setOpen(false)}
-              className="absolute inset-0 h-full w-full cursor-default bg-[#050609]/94 backdrop-blur-2xl"
+              className="absolute inset-0 h-full w-full cursor-default bg-[#06070b]/94 backdrop-blur-2xl"
             />
             <motion.nav
               className="relative flex h-full flex-col justify-between px-7 pb-8 pt-28"

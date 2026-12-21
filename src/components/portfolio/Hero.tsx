@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 import {
-  ArrowDown,
+  ArrowDownRight,
   ArrowUpRight,
   Download,
   Github,
@@ -22,14 +22,14 @@ const HeroScene = dynamic(() => import("./HeroScene"), {
   loading: () => <div className="hero-fallback" aria-hidden="true" />,
 });
 
-function splitLetters(word: string, gradient = false) {
+function splitLetters(word: string, gradient = false, italic = false) {
   const letters = Array.from(word);
   return letters.map((letter, index) => {
     const style: CSSProperties | undefined = gradient
       ? {
           backgroundImage:
-            "linear-gradient(104deg, #f7e7bd 0%, #e8c98b 28%, #c9a35b 52%, #a47c39 72%, #f0d69a 100%)",
-          backgroundSize: "720% 100%",
+            "linear-gradient(106deg, #fff5da 0%, #f3dca4 26%, #d9b678 52%, #a9854a 74%, #f7e3ae 100%)",
+          backgroundSize: "740% 100%",
           backgroundPosition: `${(index / Math.max(letters.length - 1, 1)) * 100}% center`,
           WebkitBackgroundClip: "text",
           backgroundClip: "text",
@@ -39,12 +39,23 @@ function splitLetters(word: string, gradient = false) {
       : undefined;
 
     return (
-      <span className="hero-letter" key={`${letter}-${index}`} style={style}>
+      <span
+        className={`hero-letter ${italic ? "italic" : ""}`}
+        key={`${letter}-${index}`}
+        style={style}
+      >
         {letter}
       </span>
     );
   });
 }
+
+const trace = [
+  { key: "POST", value: "/api/transactions" },
+  { key: "amount", value: "24900 paise" },
+  { key: "class", value: "EXPENSE" },
+  { key: "state", value: "committed" },
+];
 
 export default function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -76,29 +87,28 @@ export default function Hero() {
       gsap.utils.toArray<T>(selector, section);
 
     const firstLetters = select<HTMLElement>(".hero-first .hero-letter");
-    const accentLetters = select<HTMLElement>(".hero-accent .hero-letter");
-    const revealTargets = select<HTMLElement>(
-      ".hero-eyebrow, .hero-identity, .hero-panel, .hero-meta, .hero-scrollcue, .hero-side",
+    const lastLetters = select<HTMLElement>(".hero-last .hero-letter");
+    const reveals = select<HTMLElement>(
+      ".hero-eyebrow, .hero-tagline, .hero-copy, .hero-panel, .hero-meta, .hero-scrollcue, .hero-legend",
     );
-    const shine = select<HTMLElement>(".hero-shine");
+    const scan = select<HTMLElement>(".hero-scan");
 
     if (!reduced) {
       gsap.set(firstLetters, {
-        yPercent: 118,
+        yPercent: 120,
         opacity: 0,
-        filter: "blur(14px)",
+        filter: "blur(16px)",
       });
-      gsap.set(accentLetters, {
-        yPercent: 118,
+      gsap.set(lastLetters, {
+        yPercent: 120,
         opacity: 0,
-        filter: "blur(16px) brightness(0.75)",
+        filter: "blur(18px) brightness(0.8)",
       });
-      gsap.set(revealTargets, { opacity: 0, y: 22 });
+      gsap.set(reveals, { opacity: 0, y: 24 });
 
       const play = () => {
         if (started) return;
         started = true;
-
         timeline = gsap.timeline({ defaults: { ease: "power4.out" } });
 
         timeline
@@ -108,72 +118,54 @@ export default function Hero() {
               yPercent: 0,
               opacity: 1,
               filter: "blur(0px)",
-              duration: 1.35,
-              stagger: 0.045,
+              duration: 1.4,
+              stagger: 0.05,
             },
             0,
           )
           .to(
-            select(".hero-eyebrow"),
-            { opacity: 1, y: 0, duration: 0.9, ease: "power3.out" },
-            0.18,
-          )
-          .to(
-            accentLetters,
+            lastLetters,
             {
               yPercent: 0,
               opacity: 1,
-              filter: "blur(0px) brightness(1.06)",
-              duration: 1.5,
-              stagger: 0.04,
-              ease: "power4.out",
+              filter: "blur(0px) brightness(1.04)",
+              duration: 1.55,
+              stagger: 0.045,
             },
-            0.12,
+            0.14,
+          )
+          .fromTo(
+            scan,
+            { yPercent: -40, opacity: 0 },
+            { yPercent: 240, opacity: 0.85, duration: 1.7, ease: "power2.inOut" },
+            0.35,
+          )
+          .to(scan, { opacity: 0, duration: 0.5 }, 1.9)
+          .to(
+            select(".hero-eyebrow"),
+            { opacity: 1, y: 0, duration: 0.9 },
+            0.2,
           )
           .to(
-            accentLetters,
-            {
-              filter: "blur(0px) brightness(1.18)",
-              duration: 0.7,
-              yoyo: true,
-              repeat: 1,
-              stagger: 0.04,
-              ease: "power2.inOut",
-            },
-            0.9,
-          )
-          .to(
-            select(".hero-identity"),
-            { opacity: 1, y: 0, duration: 1, ease: "power3.out" },
-            0.78,
+            select(".hero-tagline, .hero-copy"),
+            { opacity: 1, y: 0, duration: 1, stagger: 0.12 },
+            0.72,
           )
           .to(
             select(".hero-panel"),
-            { opacity: 1, y: 0, duration: 1.1, ease: "power3.out" },
-            0.92,
+            { opacity: 1, y: 0, duration: 1.1 },
+            0.86,
           )
           .to(
-            select(".hero-meta, .hero-side"),
-            { opacity: 1, y: 0, duration: 0.9, ease: "power3.out" },
-            0.55,
+            select(".hero-meta, .hero-legend"),
+            { opacity: 1, y: 0, duration: 0.9 },
+            0.5,
           )
           .to(
             select(".hero-scrollcue"),
-            { opacity: 1, y: 0, duration: 0.9, ease: "power3.out" },
-            1.15,
-          )
-          .fromTo(
-            shine,
-            { xPercent: -170, opacity: 0 },
-            {
-              xPercent: 430,
-              opacity: 0.55,
-              duration: 1.6,
-              ease: "power2.inOut",
-            },
-            0.55,
-          )
-          .to(shine, { opacity: 0, duration: 0.35 }, 1.95);
+            { opacity: 1, y: 0, duration: 0.9 },
+            1.1,
+          );
       };
 
       if (window.__INTRO_DONE__) {
@@ -191,8 +183,8 @@ export default function Hero() {
       const canvas = section.querySelector(".hero-canvas-wrap");
       if (inner) {
         gsap.to(inner, {
-          y: -70,
-          opacity: 0.1,
+          y: -80,
+          opacity: 0.05,
           ease: "none",
           scrollTrigger: {
             trigger: section,
@@ -204,8 +196,8 @@ export default function Hero() {
       }
       if (canvas) {
         gsap.to(canvas, {
-          scale: 1.1,
-          opacity: 0.3,
+          scale: 1.12,
+          opacity: 0.2,
           ease: "none",
           scrollTrigger: {
             trigger: section,
@@ -233,127 +225,138 @@ export default function Hero() {
     >
       <div className="hero-canvas-wrap absolute inset-0 origin-center">
         <HeroScene active={sceneActive} />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_18%_60%,rgba(5,6,9,0.72),transparent_55%),linear-gradient(to_top,rgba(5,6,9,0.85),transparent_35%)] md:bg-[radial-gradient(ellipse_at_8%_55%,rgba(5,6,9,0.58),transparent_45%),linear-gradient(to_top,rgba(5,6,9,0.55),transparent_30%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_18%_58%,rgba(6,7,11,0.86),rgba(6,7,11,0.3)_48%,transparent_70%),linear-gradient(to_top,rgba(6,7,11,0.92),transparent_42%)] md:bg-[radial-gradient(ellipse_at_10%_54%,rgba(6,7,11,0.72),rgba(6,7,11,0.12)_44%,transparent_66%),linear-gradient(to_top,rgba(6,7,11,0.55),transparent_34%)]" />
       </div>
 
       <span
-        className="hero-side absolute left-3 top-1/2 hidden -translate-y-1/2 font-mono text-[8px] uppercase tracking-[0.42em] text-ink-dim/40 [writing-mode:vertical-rl] xl:block"
+        className="hero-legend absolute left-3 top-1/2 hidden -translate-y-1/2 font-mono text-[8px] uppercase tracking-[0.42em] text-ink-dim/45 [writing-mode:vertical-rl] xl:block"
         aria-hidden="true"
       >
-        Secure systems · Spring · Production
+        Backend systems, made visible
       </span>
 
-      <div className="hero-inner relative z-10 mx-auto flex min-h-[100svh] w-full max-w-[1320px] flex-col justify-between px-5 pb-7 pt-24 md:px-10 md:pb-10 md:pt-28">
+      <div className="hero-inner relative z-10 mx-auto flex min-h-[100svh] w-full max-w-[1380px] flex-col justify-between px-5 pb-6 pt-24 md:px-10 md:pb-9 md:pt-28">
         <div className="flex items-start justify-between gap-6">
           <div className="hero-meta flex items-center gap-3">
-            <span className="h-px w-7 bg-gold/45" />
+            <span className="h-px w-8 bg-gold/45" />
             <span className="eyebrow">Portfolio — 2026</span>
+            <span className="hidden font-mono text-[8px] uppercase tracking-[0.22em] text-signal/70 sm:inline">
+              / live system
+            </span>
           </div>
-          <div className="hero-meta hidden items-center gap-2.5 font-mono text-[9px] uppercase tracking-[0.2em] text-ink-dim sm:flex">
+          <div className="hero-meta hidden items-center gap-2.5 font-mono text-[9px] uppercase tracking-[0.18em] text-ink-dim sm:flex">
             <MapPin className="h-3 w-3 text-gold/70" aria-hidden="true" />
             <span>{profile.location}</span>
             <span className="text-ink-dim/30">/</span>
-            <span className="hidden md:inline">{profile.coordinates}</span>
+            <span className="text-signal/60">online</span>
           </div>
         </div>
 
-        <div className="mt-auto grid items-end gap-9 pt-14 lg:grid-cols-12 lg:gap-8 lg:pt-8">
-          <div className="lg:col-span-7">
-            <p className="hero-eyebrow eyebrow flex items-center gap-3 text-gold-bright/80">
-              <span className="inline-block h-1 w-1 rotate-45 bg-gold" />
-              {profile.title}
+        <div className="mt-auto grid items-end gap-10 pt-12 lg:grid-cols-12 lg:gap-6 lg:pt-6">
+          <div className="relative lg:col-span-8">
+            <div
+              className="pointer-events-none absolute -left-8 top-1/2 hidden -translate-y-1/2 font-mono text-[7px] uppercase leading-[2.4] tracking-[0.3em] text-ink-dim/35 [writing-mode:vertical-rl] xl:block"
+              aria-hidden="true"
+            >
+              Java / Spring Boot / MySQL
+            </div>
+
+            <p className="hero-eyebrow eyebrow flex items-center gap-3 text-gold-bright/85">
+              <span className="relative flex h-1.5 w-1.5">
+                <span className="availability-dot" />
+              </span>
+              {profile.title} · Pune, India
             </p>
 
             <h1
-              className="hero-name mt-4 text-[clamp(4.15rem,13.5vw,11.6rem)] text-ink md:mt-5"
+              className="hero-name relative mt-4 text-[clamp(3.3rem,11vw,8rem)] lg:text-[clamp(3rem,9.8vw,9.6rem)] text-ink md:mt-5"
               aria-label={profile.name}
             >
-              <span
-                className="hero-first block overflow-hidden pb-1"
-                aria-hidden="true"
-              >
+              <span className="hero-first block overflow-hidden pb-[0.02em]" aria-hidden="true">
                 {splitLetters(profile.firstName)}
               </span>
-              <span
-                className="hero-accent relative block overflow-hidden pb-2 italic text-gold-bright md:pb-4"
-                aria-hidden="true"
-              >
-                <span className="relative z-[1]">
-                  {splitLetters(profile.lastName, true)}
+              <span className="hero-last hero-serif relative -mt-[0.14em] block overflow-hidden pb-2 text-[1.02em] md:-mt-[0.16em]" aria-hidden="true">
+                <span className="relative z-[1] block pl-[0.1em] md:pl-[0.6em]">
+                  {splitLetters(profile.lastName, true, true)}
                 </span>
-                <span className="hero-shine pointer-events-none absolute inset-y-0 left-0 z-[2] w-[38%] bg-[linear-gradient(100deg,transparent,rgba(255,248,224,0.55),transparent)] opacity-0 mix-blend-soft-light" />
               </span>
+              <span
+                className="hero-scan pointer-events-none absolute inset-x-0 top-0 z-[3] h-[26%] bg-[linear-gradient(180deg,transparent,rgba(124,232,212,0.14)_42%,rgba(247,227,174,0.28)_50%,rgba(124,232,212,0.12)_58%,transparent)] mix-blend-screen"
+                aria-hidden="true"
+              />
             </h1>
 
-            <p className="hero-identity mt-5 max-w-[34rem] text-[14.5px] font-light leading-relaxed text-ink-soft md:mt-7 md:text-[17px]">
-              I build secure backend systems — from legacy Spring applications
-              to modern Spring Boot products.
-            </p>
+            <div className="mt-7 max-w-[36rem] md:mt-8">
+              <p className="hero-tagline font-display text-[clamp(1.55rem,3.4vw,2.5rem)] font-light leading-[1.05] tracking-[-0.02em] text-ink">
+                Backend systems,{" "}
+                <span className="gold-text italic">made visible.</span>
+              </p>
+              <p className="hero-copy mt-4 max-w-[31rem] text-[13.5px] font-light leading-[1.8] text-ink-soft md:text-[15px]">
+                I build secure Spring Boot services — the kind that reconcile
+                money to the exact paise, survive production traffic, and stay
+                understandable at 2 a.m.
+              </p>
+            </div>
+
+            <div className="hero-panel mt-7 flex flex-wrap items-center gap-3 md:mt-9">
+              <MagneticButton href="#journey" ariaLabel="Follow a request through the system">
+                Follow a request
+                <ArrowDownRight
+                  className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
+                  aria-hidden="true"
+                />
+              </MagneticButton>
+              <MagneticButton
+                href={profile.resume}
+                download
+                variant="ghost"
+                ariaLabel="Download resume"
+              >
+                Download resume
+                <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              </MagneticButton>
+            </div>
           </div>
 
-          <div className="hero-panel lg:col-span-5 lg:justify-self-end">
-            <div className="glass-deep relative w-full overflow-hidden rounded-[26px] p-5 md:p-6 lg:max-w-[26rem]">
+          <div className="hero-panel hidden lg:col-span-4 lg:block lg:justify-self-end">
+            <div className="panel-edge glass-deep relative w-full overflow-hidden rounded-[24px] p-5 lg:max-w-[23rem]">
               <div
-                className="pointer-events-none absolute -right-10 -top-10 h-44 w-44 rounded-full bg-[radial-gradient(circle,rgba(201,163,91,0.2),transparent_68%)]"
+                className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[radial-gradient(circle,rgba(124,232,212,0.18),transparent_66%)]"
                 aria-hidden="true"
               />
               <div className="relative">
-                <div className="flex items-center justify-between gap-4">
-                  <span className="eyebrow text-ink-dim">Availability</span>
-                  <span className="flex items-center gap-2 rounded-full border border-gold/20 bg-gold/[0.05] px-3 py-1.5">
+                <div className="flex items-center justify-between">
+                  <span className="eyebrow text-ink-dim">Live request</span>
+                  <span className="flex items-center gap-2 font-mono text-[8px] uppercase tracking-[0.18em] text-signal/80">
                     <span className="availability-dot" />
-                    <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-gold-bright/90">
-                      Open
+                    streaming
+                  </span>
+                </div>
+
+                <div className="mt-4 rounded-xl border border-white/[0.07] bg-black/30 p-3.5">
+                  <div className="flex items-center gap-1.5 pb-2.5">
+                    <span className="h-1.5 w-1.5 rounded-full bg-copper/70" />
+                    <span className="h-1.5 w-1.5 rounded-full bg-gold/60" />
+                    <span className="h-1.5 w-1.5 rounded-full bg-signal/60" />
+                    <span className="ml-auto font-mono text-[7.5px] uppercase tracking-[0.18em] text-ink-dim/50">
+                      trace / 01
                     </span>
-                  </span>
-                </div>
-
-                <p className="mt-4 font-display text-[1.45rem] font-light leading-tight text-ink md:text-[1.6rem]">
-                  {profile.availability}
-                </p>
-
-                <div className="hairline-soft my-5" />
-
-                <div className="flex items-center justify-between gap-4">
-                  <div>
-                    <p className="text-[12px] font-medium tracking-[0.02em] text-ink">
-                      {profile.title}
-                    </p>
-                    <p className="mt-1 flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.15em] text-ink-dim">
-                      <MapPin className="h-2.5 w-2.5" aria-hidden="true" />
-                      {profile.location}
-                    </p>
                   </div>
-                  <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim/70">
-                    IST / UTC+5:30
-                  </span>
+                  <div className="space-y-0.5 border-t border-white/[0.06] pt-2.5">
+                    {trace.map((row) => (
+                      <p key={row.key} className="console-line flex gap-3">
+                        <span className="w-[52px] shrink-0 text-ink-dim/50">
+                          {row.key}
+                        </span>
+                        <span className={row.key === "state" ? "console-key" : ""}>
+                          {row.value}
+                        </span>
+                      </p>
+                    ))}
+                  </div>
                 </div>
 
-                <div className="mt-5 flex flex-col gap-2.5 sm:flex-row">
-                  <MagneticButton
-                    href="#work"
-                    className="w-full sm:w-auto"
-                    ariaLabel="View my work"
-                  >
-                    View my work
-                    <ArrowDown
-                      className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-y-0.5"
-                      aria-hidden="true"
-                    />
-                  </MagneticButton>
-                  <MagneticButton
-                    href={profile.resume}
-                    download
-                    variant="ghost"
-                    className="w-full sm:w-auto"
-                    ariaLabel="Download resume"
-                  >
-                    Download resume
-                    <Download className="h-3.5 w-3.5" aria-hidden="true" />
-                  </MagneticButton>
-                </div>
-
-                <div className="mt-5 flex items-center justify-between border-t border-white/[0.06] pt-4">
+                <div className="mt-4 flex items-center justify-between border-t border-white/[0.06] pt-3.5">
                   <div className="flex items-center gap-1">
                     <a
                       href={profile.github}
@@ -390,14 +393,26 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="hero-scrollcue mt-8 flex items-end justify-between gap-6 border-t border-white/[0.06] pt-5">
+        <div className="hero-scrollcue mt-8 flex items-end justify-between gap-6 border-t border-white/[0.07] pt-5">
           <div className="flex items-center gap-4">
             <span className="scroll-cue-line" aria-hidden="true" />
-            <span className="eyebrow text-ink-dim">Scroll to explore</span>
+            <div>
+              <p className="eyebrow text-ink-dim">Scroll to follow the request</p>
+              <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim/40">
+                API → Service → Database → Ledger
+              </p>
+            </div>
           </div>
-          <span className="hidden font-mono text-[8px] uppercase tracking-[0.28em] text-ink-dim/50 md:block">
-            Backend first · Built with intent
-          </span>
+          <div className="hidden items-center gap-5 md:flex">
+            {["Java", "Spring Boot", "MySQL", "React"].map((item) => (
+              <span
+                key={item}
+                className="font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim/55"
+              >
+                {item}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>

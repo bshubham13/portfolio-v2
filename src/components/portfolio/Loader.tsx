@@ -97,11 +97,11 @@ export default function Loader() {
     >
       <div
         ref={topRef}
-        className="absolute inset-x-0 top-0 h-1/2 border-b border-gold/10 bg-[#050609]"
+        className="absolute inset-x-0 top-0 h-1/2 border-b border-gold/10 bg-[#06070b]"
       />
       <div
         ref={bottomRef}
-        className="absolute inset-x-0 bottom-0 h-1/2 bg-[#050609]"
+        className="absolute inset-x-0 bottom-0 h-1/2 bg-[#06070b]"
       />
 
       <div
@@ -169,13 +169,27 @@ export default function Loader() {
           />
         </div>
 
-        <div ref={metaRef} className="mt-5 eyebrow text-ink-dim">
-          Java Backend Engineer · Pune, IN
+        <div ref={metaRef} className="mt-5 flex flex-col items-center gap-3">
+          <span className="eyebrow text-ink-dim">
+            Java Backend Engineer · Pune, IN
+          </span>
+          <span className="flex items-center gap-3 font-mono text-[7px] uppercase tracking-[0.2em] text-ink-dim/50">
+            {["API", "Service", "Data", "Ledger"].map((stage, index) => (
+              <span key={stage} className="flex items-center gap-1.5">
+                <span
+                  className={`h-1 w-1 rounded-full ${
+                    index === 0 ? "bg-signal" : "bg-gold/40"
+                  }`}
+                />
+                {stage}
+              </span>
+            ))}
+          </span>
         </div>
       </div>
 
       <div className="absolute inset-x-0 bottom-0 z-20 flex items-center justify-between px-6 pb-6 md:px-10 md:pb-8">
-        <span className="eyebrow text-ink-dim/70">Portfolio — 2026</span>
+        <span className="eyebrow text-ink-dim/70">Initialising system</span>
         <button
           type="button"
           onClick={() => {

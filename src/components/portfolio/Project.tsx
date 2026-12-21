@@ -86,15 +86,15 @@ export default function Project() {
       className="relative overflow-hidden py-28 md:py-40"
     >
       <div
-        className="pointer-events-none absolute left-1/2 top-16 h-[520px] w-[820px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse,rgba(201,163,91,0.11),transparent_65%)] blur-2xl"
+        className="pointer-events-none absolute left-1/2 top-16 h-[520px] w-[820px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse,rgba(214,176,115,0.17),transparent_65%)] blur-2xl"
         aria-hidden="true"
       />
 
       <div className="relative mx-auto w-full max-w-[1200px] px-5 md:px-10">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
-            index="02"
-            label="Selected work"
+            index="03"
+            label="Case study"
             title={
               <>
                 Paisa<span className="gold-text italic">Sync.</span>
@@ -206,7 +206,7 @@ export default function Project() {
                 featureIcons[feature.icon as keyof typeof featureIcons];
               return (
                 <Reveal key={feature.title} delay={index * 0.04} className="h-full">
-                  <div className="group relative h-full bg-[#06090d]/95 p-6 transition-colors duration-500 hover:bg-[#0a0f15] md:p-7">
+                  <div className="group relative h-full bg-[#0a0c12]/95 p-6 transition-colors duration-500 hover:bg-[#0e1119] md:p-7">
                     <div className="flex items-center justify-between">
                       <span className="grid h-10 w-10 place-items-center rounded-full border border-gold/20 bg-gold/[0.06] text-gold-bright transition-colors duration-500 group-hover:border-gold/45 group-hover:bg-gold/[0.1]">
                         <Icon className="h-4 w-4" aria-hidden="true" />
