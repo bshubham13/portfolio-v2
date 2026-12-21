@@ -173,7 +173,7 @@ export default function Loader() {
           <span className="eyebrow text-ink-dim">
             Java Backend Engineer · Pune, IN
           </span>
-          <span className="flex items-center gap-3 font-mono text-[7px] uppercase tracking-[0.2em] text-ink-dim/50">
+          <span className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim/50">
             {["API", "Service", "Data", "Ledger"].map((stage, index) => (
               <span key={stage} className="flex items-center gap-1.5">
                 <span

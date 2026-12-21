@@ -93,23 +93,23 @@ export default function Experience() {
 
               <div className="mt-9 hidden space-y-5 lg:block">
                 <div className="flex items-center gap-3">
-                  <span className="font-mono text-[9px] text-gold/60">01</span>
+                  <span className="font-mono text-[11px] text-gold/60">01</span>
                   <span className="h-px flex-1 bg-white/10" />
-                  <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                     Services & logic
                   </span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <span className="font-mono text-[9px] text-gold/60">02</span>
+                  <span className="font-mono text-[11px] text-gold/60">02</span>
                   <span className="h-px flex-1 bg-white/10" />
-                  <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                     Security remediation
                   </span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <span className="font-mono text-[9px] text-gold/60">03</span>
+                  <span className="font-mono text-[11px] text-gold/60">03</span>
                   <span className="h-px flex-1 bg-white/10" />
-                  <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                     Legacy → Spring Boot
                   </span>
                 </div>
@@ -153,7 +153,7 @@ export default function Experience() {
                       <p className="eyebrow text-gold/60">Production role</p>
                       <span className="flex items-center gap-2 rounded-full border border-gold/20 bg-gold/[0.05] px-3 py-1.5">
                         <span className="availability-dot" />
-                        <span className="font-mono text-[8px] uppercase tracking-[0.16em] text-gold-bright/80">
+                        <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-gold-bright/80">
                           Ship · harden · maintain
                         </span>
                       </span>
@@ -163,7 +163,7 @@ export default function Experience() {
                       {experience.role}
                       <span className="gold-text italic"> / {experience.focus}</span>
                     </h3>
-                    <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.18em] text-ink-dim">
+                    <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                       {experience.context} · {profile.location}
                     </p>
 
@@ -184,7 +184,7 @@ export default function Experience() {
                       {experience.environment.map((item) => (
                         <span
                           key={item}
-                          className="rounded-full border border-white/[0.08] bg-white/[0.02] px-3 py-1.5 font-mono text-[8px] uppercase tracking-[0.12em] text-ink-dim"
+                          className="rounded-full border border-white/[0.08] bg-white/[0.02] px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-dim"
                         >
                           {item}
                         </span>
@@ -203,7 +203,7 @@ export default function Experience() {
                         Security remediation epics
                       </p>
                     </div>
-                    <span className="hidden font-mono text-[8px] uppercase tracking-[0.16em] text-ink-dim/60 sm:block">
+                    <span className="hidden font-mono text-[11px] uppercase tracking-[0.16em] text-ink-dim/60 sm:block">
                       end to end
                     </span>
                   </div>
@@ -219,7 +219,7 @@ export default function Experience() {
                     <div className="relative grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4">
                       {experience.track.map((step, index) => (
                         <div key={step} className="track-node">
-                          <span className="grid h-[23px] w-[23px] place-items-center rounded-full border border-gold/30 bg-[#0a0c12] font-mono text-[8px] text-gold-bright">
+                          <span className="grid h-[23px] w-[23px] place-items-center rounded-full border border-gold/30 bg-[#0a0c12] font-mono text-[11px] text-gold-bright">
                             0{index + 1}
                           </span>
                           <p className="mt-2.5 text-[11px] leading-snug text-ink-soft">

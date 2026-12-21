@@ -107,7 +107,7 @@ export default function Project() {
           <Reveal delay={0.15} className="shrink-0">
             <div className="glass flex items-center gap-3 rounded-full px-4 py-2.5">
               <span className="h-1.5 w-1.5 rounded-full bg-gold shadow-[0_0_10px_rgba(201,163,91,0.8)]" />
-              <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim">
                 Personal product · Spring Boot → Android
               </span>
             </div>
@@ -129,7 +129,7 @@ export default function Project() {
               <p className="mt-2 text-[11px] uppercase tracking-[0.14em] text-ink-soft">
                 {stat.label}
               </p>
-              <p className="mt-1.5 font-mono text-[7.5px] uppercase leading-relaxed tracking-[0.14em] text-ink-dim/60">
+              <p className="mt-1.5 font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-ink-dim/60">
                 {stat.note}
               </p>
             </div>
@@ -155,7 +155,7 @@ export default function Project() {
               {project.stack.slice(0, 4).map((item) => (
                 <span
                   key={item}
-                  className="rounded-full border border-gold/15 bg-gold/[0.035] px-3 py-1.5 font-mono text-[9px] uppercase tracking-[0.12em] text-ink-dim"
+                  className="rounded-full border border-gold/15 bg-gold/[0.035] px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-dim"
                 >
                   {item}
                 </span>
@@ -170,7 +170,7 @@ export default function Project() {
               </p>
               <div className="mt-4 flex items-center gap-2 border-t border-white/[0.06] pt-4">
                 <ShieldCheck className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-                <span className="font-mono text-[8px] uppercase tracking-[0.16em] text-ink-dim">
+                <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-dim">
                   integer arithmetic · duplicate protection · backup restore
                 </span>
               </div>
@@ -182,10 +182,10 @@ export default function Project() {
               <ProjectMockup />
             </div>
             <div className="project-caption mt-5 flex items-center justify-between gap-4">
-              <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim/60">
+              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim/60">
                 Fig. 01 — Product interface
               </span>
-              <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim/40">
+              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim/40">
                 Illustrative sample data
               </span>
             </div>
@@ -195,7 +195,7 @@ export default function Project() {
         <div className="mt-20 md:mt-24">
           <div className="flex items-end justify-between gap-4">
             <p className="eyebrow">Under the hood</p>
-            <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim/50">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim/50">
               06 details
             </span>
           </div>
@@ -211,7 +211,7 @@ export default function Project() {
                       <span className="grid h-10 w-10 place-items-center rounded-full border border-gold/20 bg-gold/[0.06] text-gold-bright transition-colors duration-500 group-hover:border-gold/45 group-hover:bg-gold/[0.1]">
                         <Icon className="h-4 w-4" aria-hidden="true" />
                       </span>
-                      <span className="font-mono text-[9px] tracking-[0.16em] text-gold/35">
+                      <span className="font-mono text-[11px] tracking-[0.16em] text-gold/35">
                         0{index + 1}
                       </span>
                     </div>
@@ -235,7 +235,7 @@ export default function Project() {
         <div className="mt-16 border-y border-white/[0.06] py-6">
           <div className="mb-4 flex items-center justify-between">
             <span className="eyebrow">Built with</span>
-            <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim/50">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim/50">
               Java 21 → native Android
             </span>
           </div>

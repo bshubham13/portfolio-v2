@@ -66,7 +66,7 @@ export default function Skills() {
             <div className="flex items-center gap-5 rounded-2xl border border-white/[0.07] px-5 py-4">
               <div>
                 <p className="font-display text-3xl leading-none text-ink">05</p>
-                <p className="mt-1 font-mono text-[7px] uppercase tracking-[0.18em] text-ink-dim">
+                <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                   working groups
                 </p>
               </div>
@@ -75,7 +75,7 @@ export default function Skills() {
                 <p className="font-display text-3xl leading-none text-gold-bright">
                   16
                 </p>
-                <p className="mt-1 font-mono text-[7px] uppercase tracking-[0.18em] text-ink-dim">
+                <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                   specific tools
                 </p>
               </div>
@@ -138,7 +138,7 @@ export default function Skills() {
                   </motion.div>
 
                   <span
-                    className="pointer-events-none absolute bottom-5 right-6 font-mono text-[9px] tracking-[0.18em] text-white/10"
+                    className="pointer-events-none absolute bottom-5 right-6 font-mono text-[11px] tracking-[0.18em] text-white/10"
                     aria-hidden="true"
                   >
                     0{index + 1}
@@ -155,7 +155,7 @@ export default function Skills() {
               “The best backend code is the code nobody has to think about at
               2 a.m.”
             </p>
-            <span className="font-mono text-[8px] uppercase tracking-[0.22em] text-ink-dim/60">
+            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-ink-dim/60">
               A working belief
             </span>
           </div>

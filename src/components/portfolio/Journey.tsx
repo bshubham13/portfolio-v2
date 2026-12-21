@@ -103,7 +103,7 @@ export default function Journey() {
                 <span className="gold-text italic">End to end.</span>
               </h2>
             </div>
-            <p className="max-w-[22rem] font-mono text-[9px] uppercase leading-[2.1] tracking-[0.18em] text-ink-dim/70">
+            <p className="max-w-[22rem] font-mono text-[11px] uppercase leading-[2.1] tracking-[0.18em] text-ink-dim/70">
               Scroll to move the packet · every stage is one real boundary in
               the system
             </p>
@@ -145,7 +145,7 @@ export default function Journey() {
                         <div className="flex items-baseline justify-between gap-4">
                           <div className="flex items-baseline gap-3">
                             <span
-                              className={`font-mono text-[9px] tracking-[0.18em] transition-colors duration-500 ${
+                              className={`font-mono text-[11px] tracking-[0.18em] transition-colors duration-500 ${
                                 isActive ? "text-signal/80" : "text-ink-dim/40"
                               }`}
                             >
@@ -160,7 +160,7 @@ export default function Journey() {
                             </h3>
                           </div>
                           <span
-                            className={`shrink-0 font-mono text-[8px] uppercase tracking-[0.18em] transition-colors duration-500 ${
+                            className={`shrink-0 font-mono text-[11px] uppercase tracking-[0.18em] transition-colors duration-500 ${
                               isActive ? "text-gold-bright/80" : "text-ink-dim/35"
                             }`}
                           >
@@ -174,14 +174,14 @@ export default function Journey() {
               </ol>
 
               <div className="mt-7 hidden items-center justify-between lg:flex">
-                <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim/50">
+                <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim/50">
                   Stage{" "}
                   <span ref={counterRef} className="text-signal/80">
                     01
                   </span>{" "}
                   / 04
                 </span>
-                <span className="flex items-center gap-2 font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim/40">
+                <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim/40">
                   <span className="h-1.5 w-1.5 rounded-full bg-signal shadow-[0_0_10px_rgba(124,232,212,0.8)]" />
                   packet in flight
                 </span>
@@ -208,7 +208,7 @@ export default function Journey() {
                         <span className="h-1 w-1 rounded-full bg-signal" />
                         {stage.kicker}
                       </span>
-                      <span className="font-mono text-[9px] tracking-[0.22em] text-ink-dim/50">
+                      <span className="font-mono text-[11px] tracking-[0.22em] text-ink-dim/50">
                         {stage.index} / 04
                       </span>
                     </div>
@@ -238,7 +238,7 @@ export default function Journey() {
                         {stage.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="rounded-full border border-white/[0.08] bg-white/[0.025] px-2.5 py-1.5 font-mono text-[7.5px] uppercase tracking-[0.1em] text-ink-dim"
+                            className="rounded-full border border-white/[0.08] bg-white/[0.025] px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-ink-dim"
                           >
                             {tag}
                           </span>
@@ -275,7 +275,7 @@ export default function Journey() {
                     {journeyStages.map((item) => (
                       <span
                         key={item.id}
-                        className="font-mono text-[7.5px] uppercase tracking-[0.18em] text-ink-dim/50"
+                        className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim/50"
                       >
                         {item.node}
                       </span>
@@ -293,7 +293,7 @@ export default function Journey() {
                   <span className="text-ink">PaisaSync</span> — a product where
                   money is never a float.
                 </span>
-                <span className="flex items-center gap-2 font-mono text-[8px] uppercase tracking-[0.18em] text-gold-bright/80">
+                <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-gold-bright/80">
                   Open case study
                   <ArrowDownRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
                 </span>
@@ -315,7 +315,7 @@ export default function Journey() {
                   <span className="h-1 w-1 rounded-full bg-signal" />
                   {item.kicker}
                 </span>
-                <span className="font-mono text-[9px] text-ink-dim/45">
+                <span className="font-mono text-[11px] text-ink-dim/45">
                   {item.index} / 04
                 </span>
               </div>
@@ -339,7 +339,7 @@ export default function Journey() {
                 {item.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-full border border-white/[0.08] px-2.5 py-1 font-mono text-[7px] uppercase tracking-[0.12em] text-ink-dim"
+                    className="rounded-full border border-white/[0.08] px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-dim"
                   >
                     {tag}
                   </span>
@@ -357,7 +357,7 @@ export default function Journey() {
             This is the system behind{" "}
             <span className="text-ink">PaisaSync</span>.
           </span>
-          <span className="flex items-center gap-2 font-mono text-[8px] uppercase tracking-[0.16em] text-gold-bright/90">
+          <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-gold-bright/90">
             Case study
             <ArrowUpRight className="h-3.5 w-3.5" />
           </span>

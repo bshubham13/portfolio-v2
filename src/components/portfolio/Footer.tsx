@@ -11,11 +11,11 @@ export default function Footer() {
 
       <div className="relative mx-auto w-full max-w-[1280px] px-5 md:px-10">
         <div className="flex flex-col gap-4 border-b border-white/[0.07] pb-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="flex items-center gap-3 font-mono text-[8px] uppercase tracking-[0.24em] text-signal/70">
+          <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.24em] text-signal/70">
             <span className="h-1.5 w-1.5 rounded-full bg-signal shadow-[0_0_10px_rgba(124,232,212,0.9)]" />
             trace complete · 200 OK
           </p>
-          <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim/50">
+          <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim/50">
             every request leaves a system behind it
           </p>
         </div>
@@ -95,7 +95,7 @@ export default function Footer() {
 
             <div>
               <p className="eyebrow text-ink-dim/60">System</p>
-              <ul className="mt-4 space-y-2.5 font-mono text-[8px] uppercase tracking-[0.14em] text-ink-dim">
+              <ul className="mt-4 space-y-2.5 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-dim">
                 <li className="flex items-center justify-between gap-3">
                   <span>Runtime</span>
                   <span className="text-ink-soft">Java 21</span>
@@ -122,16 +122,16 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col gap-4 border-t border-white/[0.07] pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim/60">
+          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim/60">
             © {new Date().getFullYear()} {profile.name} · {profile.title}
           </p>
           <div className="flex items-center gap-6">
-            <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim/40">
+            <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim/40">
               {profile.coordinates}
             </span>
             <a
               href="#home"
-              className="group flex items-center gap-1.5 font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim transition-colors hover:text-gold-bright"
+              className="group flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim transition-colors hover:text-gold-bright"
             >
               Back to top
               <ArrowUp

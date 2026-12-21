@@ -88,7 +88,7 @@ export default function Navbar() {
               <span className="block text-[12px] font-medium tracking-[0.04em] text-ink">
                 Shubham Bhosale
               </span>
-              <span className="block whitespace-nowrap font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim">
+              <span className="block whitespace-nowrap font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim">
                 Java Backend Engineer
               </span>
             </span>
@@ -124,7 +124,7 @@ export default function Navbar() {
           <div className="flex items-center gap-2">
             <span className="hidden items-center gap-2 rounded-full border border-gold/15 bg-gold/[0.04] px-3 py-1.5 xl:flex">
               <span className="availability-dot" />
-              <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim">
+              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                 Available
               </span>
             </span>

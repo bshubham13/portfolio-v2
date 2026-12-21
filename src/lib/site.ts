@@ -9,12 +9,12 @@ export const profile = {
   identity:
     "I build secure backend systems — from legacy Spring applications to modern Spring Boot products.",
   availability: "Open to product-based backend roles",
-  email: "hello@shubhambhosale.dev",
+  email: "bshubham1122@gmail.com",
   github: "https://github.com/bshubham13",
   githubLabel: "github.com/bshubham13",
   linkedin: "https://www.linkedin.com/in/shubham-bhosale-java",
   linkedinLabel: "linkedin.com/in/shubham-bhosale-java",
-  resume: "/Shubham-Bhosale-Resume.pdf",
+  resume: "./Shubham-Bhosale-Resume.pdf",
 } as const;
 
 export const navItems = [
@@ -32,14 +32,14 @@ export const journeyStages = [
     index: "00",
     node: "API",
     title: "The request arrives",
-    kicker: "Edge · gateway",
-    body: "A client posts a transaction. The edge authenticates the caller, rejects anything malformed, and only then lets the request travel inward. Nothing reaches the domain until identity is proven.",
+    kicker: "Edge · validation",
+    body: "A client posts a transaction. The API validates the payload shape, rejects malformed amounts and types, and only then lets the request travel inward. Nothing reaches the domain until the input is proven clean.",
     lines: [
       { key: "POST", value: "/api/transactions" },
-      { key: "auth", value: "bearer · verified" },
+      { key: "check", value: "validation · strict" },
       { key: "body", value: "amount, type, account" },
     ],
-    tags: ["REST", "Spring Security", "validation"],
+    tags: ["REST", "input validation", "typed payload"],
   },
   {
     id: "service",

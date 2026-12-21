@@ -20,7 +20,7 @@ type NodeSpec = {
 const NODES: NodeSpec[] = [
   {
     label: "API",
-    detail: "gateway",
+    detail: "rest · validated",
     position: [0, 0.95, 0],
     radius: 0.13,
     tone: "gold",
@@ -36,23 +36,23 @@ const NODES: NodeSpec[] = [
   },
   {
     label: "Database",
-    detail: "mysql · flyway",
+    detail: "mysql 8",
     position: [3.05, -1.0, 0.25],
     radius: 0.1,
     tone: "gold",
     labelOffset: [0.05, -0.46, 0],
   },
   {
-    label: "Queue",
-    detail: "async",
+    label: "Flyway",
+    detail: "schema versions",
     position: [-1.75, -0.1, 0.6],
     radius: 0.075,
     tone: "signal",
     labelOffset: [-0.2, 0.42, 0],
   },
   {
-    label: "Cache",
-    detail: "hot path",
+    label: "Analytics",
+    detail: "budgets · exact",
     position: [1.05, 1.85, 0.45],
     radius: 0.07,
     tone: "gold",
@@ -301,7 +301,7 @@ function Node({
           zIndexRange={[4, 0]}
         >
           <span
-            className="flex items-center gap-2 whitespace-nowrap font-mono text-[8px] uppercase tracking-[0.24em]"
+            className="flex items-center gap-2 whitespace-nowrap font-mono text-[11px] uppercase tracking-[0.24em]"
             style={{ color: spec.tone === "signal" ? "#a9f5e8" : "#e7d6b0" }}
           >
             <span
@@ -309,7 +309,7 @@ function Node({
               style={{ backgroundColor: tone }}
             />
             {spec.label}
-            <span className="text-[7px] tracking-[0.16em] opacity-40">
+            <span className="text-[11px] tracking-[0.16em] opacity-40">
               {spec.detail}
             </span>
           </span>
