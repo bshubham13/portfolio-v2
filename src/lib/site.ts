@@ -18,18 +18,78 @@ export const profile = {
 } as const;
 
 export const navItems = [
-  { label: "About", href: "#about" },
+  { label: "System", href: "#system" },
+  { label: "Journey", href: "#journey" },
   { label: "Work", href: "#work" },
-  { label: "Skills", href: "#skills" },
+  { label: "Craft", href: "#craft" },
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
+] as const;
+
+export const journeyStages = [
+  {
+    id: "edge",
+    index: "00",
+    node: "API",
+    title: "The request arrives",
+    kicker: "Edge · gateway",
+    body: "A client posts a transaction. The edge authenticates the caller, rejects anything malformed, and only then lets the request travel inward. Nothing reaches the domain until identity is proven.",
+    lines: [
+      { key: "POST", value: "/api/transactions" },
+      { key: "auth", value: "bearer · verified" },
+      { key: "body", value: "amount, type, account" },
+    ],
+    tags: ["REST", "Spring Security", "validation"],
+  },
+  {
+    id: "service",
+    index: "01",
+    node: "Service",
+    title: "Rules, enforced",
+    kicker: "Service · domain",
+    body: "Spring services decide what the request actually means. Amounts are parsed into integer paise. Classification is explicit — EXPENSE, INCOME, TRANSFER or LOAN_RECEIVED — never inferred from a minus sign.",
+    lines: [
+      { key: "amount", value: "24900 → long paise" },
+      { key: "type", value: "EXPENSE" },
+      { key: "rule", value: "transfers ≠ income" },
+    ],
+    tags: ["Spring Boot", "business logic", "integer paise"],
+  },
+  {
+    id: "data",
+    index: "02",
+    node: "MySQL",
+    title: "The write is atomic",
+    kicker: "Data · persistence",
+    body: "The transaction is written through Flyway-managed schema versions. Either every side of the movement is recorded, or none of it is. The ledger stays consistent even when the request fails.",
+    lines: [
+      { key: "store", value: "MySQL 8" },
+      { key: "schema", value: "Flyway · versioned" },
+      { key: "commit", value: "atomic" },
+    ],
+    tags: ["MySQL", "Flyway", "transactions"],
+  },
+  {
+    id: "ledger",
+    index: "03",
+    node: "Ledger",
+    title: "The numbers reconcile",
+    kicker: "Analytics · response",
+    body: "Transfers between accounts and loans received are excluded from income and expense totals. One reconciled ledger powers budgets, analytics and every client — and the response returns with the balance still exact.",
+    lines: [
+      { key: "exclude", value: "TRANSFER · LOAN_RECEIVED" },
+      { key: "return", value: "200 · reconciled" },
+      { key: "drift", value: "0" },
+    ],
+    tags: ["analytics", "budgets", "backup / restore"],
+  },
 ] as const;
 
 export const aboutParagraphs = [
   "I work on production backend systems — the kind with real users, real data, and no room for guesswork.",
   "My path started in legacy Spring applications held together with XML. Carrying that code into modern Spring Boot, without changing the behaviour people depend on, is the part of the job I care about most.",
   "Lately, much of my work is security remediation: reading dependency reports, tracing vulnerable paths, tightening authentication design, and validating input before it ever reaches the domain.",
-  "I don't chase architecture for its own sake. I like services that are secure, maintainable, and predictable when traffic arrives.",
+  "I don't chase architecture for its own sake. I like services that are secure, maintainable, and predictable when traffic arrives — systems where you can see the request, follow it, and trust the result.",
 ] as const;
 
 export const principles = [

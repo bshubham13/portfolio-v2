@@ -73,8 +73,8 @@ void main() {
   );
 
   vec3 base = mix(
-    vec3(0.010, 0.014, 0.024),
-    vec3(0.026, 0.033, 0.047),
+    vec3(0.016, 0.020, 0.034),
+    vec3(0.036, 0.045, 0.064),
     smoothstep(0.0, 1.0, uv.y)
   );
 
@@ -82,12 +82,13 @@ void main() {
   vec3 amber = vec3(0.95, 0.72, 0.36);
   vec3 col = base;
 
-  col += gold * ribbon * 0.40;
-  col += amber * pow(band, 3.0) * 0.19;
+  col += gold * ribbon * 0.44;
+  col += amber * pow(band, 3.0) * 0.22;
 
   float ribbon2 = smoothstep(0.55, 0.95, fbm(p * 1.4 + vec2(-t * 0.5, 3.1)));
   ribbon2 *= smoothstep(0.92, 0.1, length(uv - vec2(0.15, 0.86)));
-  col += gold * ribbon2 * 0.12;
+  col += gold * ribbon2 * 0.13;
+  col += vec3(0.16, 0.55, 0.5) * ribbon2 * 0.05;
 
   float sweep = sin((uv.x * 1.4 + uv.y * 0.8) * 2.6 + uTime * 0.07) * 0.5 + 0.5;
   col += gold * pow(sweep, 8.0) * 0.032;
@@ -234,7 +235,7 @@ export default function AuroraBackground() {
   return (
     <div className="pointer-events-none fixed inset-0 z-0" aria-hidden="true">
       <canvas ref={canvasRef} className="h-full w-full" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_-20%,transparent_20%,rgba(5,6,9,0.55)_75%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_-20%,transparent_20%,rgba(8,10,16,0.5)_75%)]" />
     </div>
   );
 }

@@ -100,9 +100,9 @@ export default function About() {
 
   return (
     <section
-      id="about"
+      id="system"
       ref={sectionRef}
-      className="relative overflow-hidden py-28 md:py-40"
+      className="relative overflow-clip py-28 md:py-40"
     >
       <div
         className="pointer-events-none absolute left-1/2 top-0 h-px w-[80%] -translate-x-1/2 bg-gradient-to-r from-transparent via-gold/20 to-transparent"
@@ -115,17 +115,41 @@ export default function About() {
             <div className="lg:sticky lg:top-32">
               <SectionHeading
                 index="01"
-                label="About"
+                label="The system"
                 title={
                   <>
                     Built for the parts that{" "}
                     <span className="gold-text italic">must not break.</span>
                   </>
                 }
-                intro="Production systems reward care, context, and a little restraint. That is where I do my best work."
+                intro="A backend is a promise: the request is understood, the write is exact, and the answer can be trusted. That is the layer I care about making visible."
               />
 
-              <div className="mt-10 hidden lg:block">
+              <div className="mt-9 hidden gap-2 lg:grid lg:grid-cols-2">
+                {[
+                  ["Edge", "identity"],
+                  ["Service", "rules"],
+                  ["Data", "consistency"],
+                  ["Client", "clarity"],
+                ].map(([layer, note], index) => (
+                  <div
+                    key={layer}
+                    className="flex items-center justify-between rounded-xl border border-white/[0.07] bg-white/[0.02] px-3.5 py-2.5"
+                  >
+                    <span className="flex items-center gap-2">
+                      <span className="font-mono text-[8px] text-gold/50">
+                        0{index + 1}
+                      </span>
+                      <span className="text-[11px] text-ink-soft">{layer}</span>
+                    </span>
+                    <span className="font-mono text-[7.5px] uppercase tracking-[0.14em] text-ink-dim/60">
+                      {note}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-4 hidden lg:block">
                 <Reveal delay={0.1}>
                   <PrinciplesCard />
                 </Reveal>
@@ -212,7 +236,7 @@ export default function About() {
             <div className="mt-10 flex items-center gap-5">
               <div className="about-rule h-px w-20 origin-left bg-gradient-to-r from-gold/70 to-transparent" />
               <p className="font-mono text-[8px] uppercase tracking-[0.28em] text-ink-dim/60">
-                No inflated claims — just the work
+                One request · one accountable system
               </p>
             </div>
           </div>

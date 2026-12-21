@@ -29,7 +29,7 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Shubham Bhosale — Java Backend Engineer",
   description:
-    "Shubham Bhosale is a Java Backend Engineer in Pune, India, building secure backend systems — from legacy Spring applications to modern Spring Boot products.",
+    "Backend systems, made visible. Shubham Bhosale is a Java Backend Engineer in Pune, India, building secure Spring Boot services — from legacy Spring applications to modern products like PaisaSync.",
   applicationName: "Shubham Bhosale — Portfolio",
   authors: [{ name: profile.name, url: profile.github }],
   creator: profile.name,
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#050609",
+  themeColor: "#06070b",
   colorScheme: "dark",
 };
 

@@ -6,6 +6,7 @@ import CursorGlow from "@/components/portfolio/CursorGlow";
 import Navbar from "@/components/portfolio/Navbar";
 import Hero from "@/components/portfolio/Hero";
 import About from "@/components/portfolio/About";
+import Journey from "@/components/portfolio/Journey";
 import LedgerScene from "@/components/portfolio/LedgerScene";
 import Project from "@/components/portfolio/Project";
 import Skills from "@/components/portfolio/Skills";
@@ -19,6 +20,7 @@ export default function Home() {
       <Loader />
       <SmoothScroll />
       <AuroraBackground />
+      <div className="atmosphere" aria-hidden="true" />
       <div className="vignette" aria-hidden="true" />
       <ScrollProgress />
       <CursorGlow />
@@ -27,6 +29,7 @@ export default function Home() {
       <main id="main" className="relative z-10" tabIndex={-1}>
         <Hero />
         <About />
+        <Journey />
         <LedgerScene />
         <Project />
         <Skills />

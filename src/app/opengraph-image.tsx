@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 export const dynamic = 'force-static';
 
 export const alt =
-  "Shubham Bhosale — Java Backend Engineer. Secure backend systems, from legacy Spring to modern Spring Boot.";
+  "Shubham Bhosale — Java Backend Engineer. Backend systems, made visible.";
 
 export const size = {
   width: 1200,
@@ -21,7 +21,7 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#050609",
+          backgroundColor: "#06070b",
           padding: "54px 64px 48px",
           color: "#ece7da",
           position: "relative",
@@ -128,8 +128,8 @@ export default function OpenGraphImage() {
               lineHeight: 1.45,
             }}
           >
-            I build secure backend systems — from legacy Spring applications to
-            modern Spring Boot products.
+            Backend systems, made visible. Secure Spring Boot services, built to
+            hold under production load.
           </div>
         </div>
 

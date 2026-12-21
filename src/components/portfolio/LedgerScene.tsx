@@ -66,13 +66,13 @@ export default function LedgerScene() {
     >
       <div className="hidden lg:block">
         <div className="ledger-sticky">
-          <div className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#050609] to-transparent" />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#050609] to-transparent" />
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#06070b] to-transparent" />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#06070b] to-transparent" />
 
           <div className="absolute left-1/2 top-24 z-20 w-full max-w-[1200px] -translate-x-1/2 px-10">
             <div className="flex items-end justify-between gap-8">
               <div>
-                <p className="eyebrow text-gold/60">Interlude — the ledger</p>
+                <p className="eyebrow text-gold/60">Case study — the ledger</p>
                 <h2 className="display mt-3 text-[clamp(1.8rem,3vw,2.7rem)] text-ink">
                   Four kinds of money.{" "}
                   <span className="gold-text italic">One clean ledger.</span>
@@ -157,7 +157,7 @@ export default function LedgerScene() {
 
       <div className="mx-auto w-full max-w-[1200px] px-5 py-24 lg:hidden">
         <div className="flex items-center gap-4">
-          <span className="eyebrow text-gold/60">Interlude — the ledger</span>
+          <span className="eyebrow text-gold/60">Case study — the ledger</span>
           <span className="h-px flex-1 bg-white/10" />
         </div>
         <h2 className="display mt-5 text-[clamp(2.2rem,9vw,3.6rem)] text-ink">

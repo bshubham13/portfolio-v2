@@ -41,17 +41,17 @@ export default function Skills() {
   const reduced = useReducedMotion();
 
   return (
-    <section id="skills" className="relative overflow-hidden py-28 md:py-40">
+    <section id="craft" className="relative overflow-hidden py-28 md:py-40">
       <div
-        className="pointer-events-none absolute -left-40 top-1/3 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(201,163,91,0.08),transparent_68%)] blur-2xl"
+        className="pointer-events-none absolute -left-40 top-1/3 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(214,176,115,0.13),transparent_68%)] blur-2xl"
         aria-hidden="true"
       />
 
       <div className="relative mx-auto w-full max-w-[1200px] px-5 md:px-10">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
-            index="03"
-            label="Capabilities"
+            index="04"
+            label="Craft"
             title={
               <>
                 The stack I trust{" "}
