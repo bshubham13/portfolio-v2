@@ -229,7 +229,7 @@ export default function Hero() {
       </div>
 
       <span
-        className="hero-legend absolute left-3 top-1/2 hidden -translate-y-1/2 font-mono text-[8px] uppercase tracking-[0.42em] text-ink-dim/45 [writing-mode:vertical-rl] xl:block"
+        className="hero-legend absolute left-3 top-1/2 hidden -translate-y-1/2 font-mono text-[11px] uppercase tracking-[0.42em] text-ink-dim/45 [writing-mode:vertical-rl] xl:block"
         aria-hidden="true"
       >
         Backend systems, made visible
@@ -240,11 +240,11 @@ export default function Hero() {
           <div className="hero-meta flex items-center gap-3">
             <span className="h-px w-8 bg-gold/45" />
             <span className="eyebrow">Portfolio — 2026</span>
-            <span className="hidden font-mono text-[8px] uppercase tracking-[0.22em] text-signal/70 sm:inline">
+            <span className="hidden font-mono text-[11px] uppercase tracking-[0.22em] text-signal/70 sm:inline">
               / live system
             </span>
           </div>
-          <div className="hero-meta hidden items-center gap-2.5 font-mono text-[9px] uppercase tracking-[0.18em] text-ink-dim sm:flex">
+          <div className="hero-meta hidden items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim sm:flex">
             <MapPin className="h-3 w-3 text-gold/70" aria-hidden="true" />
             <span>{profile.location}</span>
             <span className="text-ink-dim/30">/</span>
@@ -255,7 +255,7 @@ export default function Hero() {
         <div className="mt-auto grid items-end gap-10 pt-12 lg:grid-cols-12 lg:gap-6 lg:pt-6">
           <div className="relative lg:col-span-8">
             <div
-              className="pointer-events-none absolute -left-8 top-1/2 hidden -translate-y-1/2 font-mono text-[7px] uppercase leading-[2.4] tracking-[0.3em] text-ink-dim/35 [writing-mode:vertical-rl] xl:block"
+              className="pointer-events-none absolute -left-8 top-1/2 hidden -translate-y-1/2 font-mono text-[11px] uppercase leading-[2.4] tracking-[0.3em] text-ink-dim/35 [writing-mode:vertical-rl] xl:block"
               aria-hidden="true"
             >
               Java / Spring Boot / MySQL
@@ -327,7 +327,7 @@ export default function Hero() {
               <div className="relative">
                 <div className="flex items-center justify-between">
                   <span className="eyebrow text-ink-dim">Live request</span>
-                  <span className="flex items-center gap-2 font-mono text-[8px] uppercase tracking-[0.18em] text-signal/80">
+                  <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-signal/80">
                     <span className="availability-dot" />
                     streaming
                   </span>
@@ -338,7 +338,7 @@ export default function Hero() {
                     <span className="h-1.5 w-1.5 rounded-full bg-copper/70" />
                     <span className="h-1.5 w-1.5 rounded-full bg-gold/60" />
                     <span className="h-1.5 w-1.5 rounded-full bg-signal/60" />
-                    <span className="ml-auto font-mono text-[7.5px] uppercase tracking-[0.18em] text-ink-dim/50">
+                    <span className="ml-auto font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim/50">
                       trace / 01
                     </span>
                   </div>
@@ -379,7 +379,7 @@ export default function Hero() {
                   </div>
                   <a
                     href={`mailto:${profile.email}`}
-                    className="group flex items-center gap-1.5 font-mono text-[8px] uppercase tracking-[0.16em] text-ink-dim transition-colors hover:text-gold-bright"
+                    className="group flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-dim transition-colors hover:text-gold-bright"
                   >
                     Say hello
                     <ArrowUpRight
@@ -398,7 +398,7 @@ export default function Hero() {
             <span className="scroll-cue-line" aria-hidden="true" />
             <div>
               <p className="eyebrow text-ink-dim">Scroll to follow the request</p>
-              <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim/40">
+              <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim/40">
                 API → Service → Database → Ledger
               </p>
             </div>
@@ -407,7 +407,7 @@ export default function Hero() {
             {["Java", "Spring Boot", "MySQL", "React"].map((item) => (
               <span
                 key={item}
-                className="font-mono text-[8px] uppercase tracking-[0.2em] text-ink-dim/55"
+                className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-dim/55"
               >
                 {item}
               </span>

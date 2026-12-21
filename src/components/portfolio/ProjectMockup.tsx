@@ -47,7 +47,7 @@ export default function ProjectMockup() {
         <ShieldCheck className="h-4 w-4 text-gold-bright" aria-hidden="true" />
         <div>
           <p className="font-display text-lg leading-none text-ink">132</p>
-          <p className="mt-0.5 font-mono text-[7px] uppercase tracking-[0.16em] text-ink-dim">
+          <p className="mt-0.5 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-dim">
             Android tests
           </p>
         </div>
@@ -61,10 +61,10 @@ export default function ProjectMockup() {
           ₹
         </span>
         <div>
-          <p className="font-mono text-[8px] uppercase tracking-[0.14em] text-ink">
+          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink">
             integer paise
           </p>
-          <p className="mt-0.5 font-mono text-[7px] uppercase tracking-[0.14em] text-ink-dim">
+          <p className="mt-0.5 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-dim">
             never a float
           </p>
         </div>
@@ -83,11 +83,11 @@ export default function ProjectMockup() {
             </div>
             <div className="mx-auto flex items-center gap-1.5 rounded-md border border-white/[0.06] bg-black/20 px-2.5 py-1">
               <LockKeyhole className="h-2 w-2 text-ink-dim/60" aria-hidden="true" />
-              <span className="font-mono text-[7.5px] tracking-[0.06em] text-ink-dim">
+              <span className="font-mono text-[11px] tracking-[0.06em] text-ink-dim">
                 paisasync / overview
               </span>
             </div>
-            <span className="hidden font-mono text-[7px] uppercase tracking-[0.16em] text-ink-dim/50 sm:block">
+            <span className="hidden font-mono text-[11px] uppercase tracking-[0.16em] text-ink-dim/50 sm:block">
               Preview
             </span>
           </div>
@@ -95,7 +95,7 @@ export default function ProjectMockup() {
           <div className="grid grid-cols-1 sm:grid-cols-[118px_1fr] md:grid-cols-[132px_1fr]">
             <aside className="hidden flex-col border-r border-white/[0.05] bg-white/[0.012] p-3 sm:flex">
               <div className="flex items-center gap-2">
-                <span className="grid h-6 w-6 place-items-center rounded-md border border-gold/30 bg-gold/10 font-mono text-[9px] text-gold-bright">
+                <span className="grid h-6 w-6 place-items-center rounded-md border border-gold/30 bg-gold/10 font-mono text-[11px] text-gold-bright">
                   PS
                 </span>
                 <span className="text-[10px] font-medium tracking-tight text-ink">
@@ -116,7 +116,7 @@ export default function ProjectMockup() {
                       }`}
                     >
                       <Icon className="h-2.5 w-2.5" aria-hidden="true" />
-                      <span className="text-[8px] tracking-tight">{item.label}</span>
+                      <span className="text-[11px] tracking-tight">{item.label}</span>
                     </div>
                   );
                 })}
@@ -126,7 +126,7 @@ export default function ProjectMockup() {
                 <p className="font-mono text-[6.5px] uppercase tracking-[0.16em] text-ink-dim/60">
                   Money in
                 </p>
-                <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.12em] text-gold/80">
+                <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.12em] text-gold/80">
                   integer paise
                 </p>
               </div>
@@ -138,7 +138,7 @@ export default function ProjectMockup() {
                   <p className="text-[11px] font-medium tracking-tight text-ink">
                     Overview
                   </p>
-                  <p className="mt-0.5 font-mono text-[7px] uppercase tracking-[0.12em] text-ink-dim/70">
+                  <p className="mt-0.5 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-dim/70">
                     Sample data · interface preview
                   </p>
                 </div>
@@ -147,7 +147,7 @@ export default function ProjectMockup() {
                     <LockKeyhole className="h-2 w-2" aria-hidden="true" />
                     local-first
                   </span>
-                  <span className="grid h-5 w-5 place-items-center rounded-full border border-gold/25 bg-gold/10 text-[7px] text-gold-bright">
+                  <span className="grid h-5 w-5 place-items-center rounded-full border border-gold/25 bg-gold/10 text-[11px] text-gold-bright">
                     SB
                   </span>
                 </div>
@@ -155,7 +155,7 @@ export default function ProjectMockup() {
 
               <div className="mt-3 grid grid-cols-[1.35fr_1fr] gap-2">
                 <div className="rounded-xl border border-white/[0.06] bg-white/[0.018] p-3">
-                  <p className="font-mono text-[7px] uppercase tracking-[0.16em] text-ink-dim">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-dim">
                     Net position
                   </p>
                   <p className="mt-1.5 font-display text-[clamp(1.35rem,4vw,2.05rem)] leading-none tracking-tight text-ink">
@@ -234,7 +234,7 @@ export default function ProjectMockup() {
                         transition={{ duration: reduced ? 0 : 1.6, delay: 0.35, ease: "easeOut" }}
                       />
                     </svg>
-                    <span className="absolute inset-0 grid place-items-center font-mono text-[9px] text-ink">
+                    <span className="absolute inset-0 grid place-items-center font-mono text-[11px] text-ink">
                       68%
                     </span>
                   </div>
@@ -262,7 +262,7 @@ export default function ProjectMockup() {
                         {category.label}
                       </span>
                     </div>
-                    <p className="mt-1 font-mono text-[8px] text-ink-soft">
+                    <p className="mt-1 font-mono text-[11px] text-ink-soft">
                       {category.amount}
                     </p>
                   </div>
@@ -292,7 +292,7 @@ export default function ProjectMockup() {
                         }}
                       />
                       <div>
-                        <p className="text-[8px] leading-tight text-ink-soft">
+                        <p className="text-[11px] leading-tight text-ink-soft">
                           {transaction.label}
                         </p>
                         <p className="font-mono text-[6px] uppercase tracking-[0.1em] text-ink-dim/60">
@@ -300,7 +300,7 @@ export default function ProjectMockup() {
                         </p>
                       </div>
                     </div>
-                    <span className="font-mono text-[7.5px] text-ink-dim">
+                    <span className="font-mono text-[11px] text-ink-dim">
                       {transaction.amount}
                     </span>
                   </div>
@@ -310,7 +310,7 @@ export default function ProjectMockup() {
               <div className="mt-2 flex items-center justify-between gap-2 rounded-lg border border-gold/15 bg-gold/[0.045] px-2.5 py-1.5">
                 <div className="flex items-center gap-1.5">
                   <UploadCloud className="h-3 w-3 text-gold" aria-hidden="true" />
-                  <span className="text-[7.5px] text-ink-soft">
+                  <span className="text-[11px] text-ink-soft">
                     Bank CSV import
                   </span>
                 </div>

@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --color-void: #080a10;
+  --color-void: #0b101c;
   --color-ink: #f3eee3;
   --color-ink-soft: #cec6b6;
   --color-ink-dim: #9d9789;
@@ -20,14 +20,14 @@
   --font-sans: var(--font-manrope);
   --font-mono: var(--font-jetbrains);
 
-  --color-background: #080a10;
+  --color-background: #0b101c;
   --color-foreground: #f3eee3;
-  --color-card: #0a0c12;
+  --color-card: #101725;
   --color-card-foreground: #f3eee3;
-  --color-popover: #0a0c12;
+  --color-popover: #101725;
   --color-popover-foreground: #f3eee3;
   --color-primary: #d6b073;
-  --color-primary-foreground: #08090d;
+  --color-primary-foreground: #0d1220;
   --color-secondary: #11141b;
   --color-secondary-foreground: #f3eee3;
   --color-muted: #11141b;
@@ -35,7 +35,7 @@
   --color-accent: #11141b;
   --color-accent-foreground: #f3eee3;
   --color-destructive: #d98b6a;
-  --color-destructive-foreground: #08090d;
+  --color-destructive-foreground: #0d1220;
   --color-border: rgba(214, 176, 115, 0.2);
   --color-input: rgba(255, 255, 255, 0.08);
   --color-ring: #d6b073;
@@ -47,7 +47,7 @@
 
 :root {
   --radius: 1rem;
-  --void: #080a10;
+  --void: #0b101c;
   --ink: #f3eee3;
   --gold: #d6b073;
   --gold-bright: #f7e3ae;
@@ -61,7 +61,7 @@
 }
 
 html {
-  background: #080a10;
+  background: #0b101c;
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }
@@ -80,7 +80,7 @@ html.lenis body {
 }
 
 body {
-  background-color: #080a10;
+  background-color: #0b101c;
   color: var(--ink);
   font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   font-feature-settings: "ss01" 1, "cv11" 1;
@@ -108,7 +108,7 @@ body {
 
 ::selection {
   background: rgba(214, 176, 115, 0.85);
-  color: #08090d;
+  color: #0d1220;
 }
 
 ::-webkit-scrollbar {
@@ -117,12 +117,12 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #080a10;
+  background: #0b101c;
 }
 
 ::-webkit-scrollbar-thumb {
   background: linear-gradient(180deg, #5d4a2a, #b48f51 45%, #3b3020);
-  border: 2px solid #080a10;
+  border: 2px solid #0b101c;
   border-radius: 999px;
 }
 
@@ -132,7 +132,7 @@ body {
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: #8b6a34 #080a10;
+  scrollbar-color: #8b6a34 #0b101c;
 }
 
 :focus-visible {
@@ -153,7 +153,7 @@ section {
   transform: translateY(-160%);
   border-radius: 999px;
   border: 1px solid rgba(214, 176, 115, 0.4);
-  background: #0a0c12;
+  background: #101725;
   padding: 10px 18px;
   font-family: var(--font-manrope), sans-serif;
   font-size: 13px;

@@ -15,14 +15,14 @@ function PrinciplesCard() {
     <TiltCard className="glass glass-hover rounded-3xl p-6 md:p-7">
       <div className="flex items-center justify-between">
         <span className="eyebrow">Operating principles</span>
-        <span className="font-mono text-[9px] tracking-[0.2em] text-gold/50">
+        <span className="font-mono text-[11px] tracking-[0.2em] text-gold/50">
           / 03
         </span>
       </div>
       <ul className="mt-5 space-y-4">
         {principles.map((principle, index) => (
           <li key={principle} className="flex gap-3.5">
-            <span className="mt-0.5 font-mono text-[9px] text-gold/60">
+            <span className="mt-0.5 font-mono text-[11px] text-gold/60">
               0{index + 1}
             </span>
             <span className="text-[13px] leading-relaxed text-ink-soft">
@@ -137,12 +137,12 @@ export default function About() {
                     className="flex items-center justify-between rounded-xl border border-white/[0.07] bg-white/[0.02] px-3.5 py-2.5"
                   >
                     <span className="flex items-center gap-2">
-                      <span className="font-mono text-[8px] text-gold/50">
+                      <span className="font-mono text-[11px] text-gold/50">
                         0{index + 1}
                       </span>
                       <span className="text-[11px] text-ink-soft">{layer}</span>
                     </span>
-                    <span className="font-mono text-[7.5px] uppercase tracking-[0.14em] text-ink-dim/60">
+                    <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-dim/60">
                       {note}
                     </span>
                   </div>
@@ -185,7 +185,7 @@ export default function About() {
 
               <div className="flex items-center justify-between">
                 <span className="eyebrow">The migration I care about</span>
-                <span className="font-mono text-[9px] text-ink-dim/60">
+                <span className="font-mono text-[11px] text-ink-dim/60">
                   legacy → modern
                 </span>
               </div>
@@ -195,7 +195,7 @@ export default function About() {
                   <p className="font-display text-[clamp(1.4rem,3vw,2rem)] font-light leading-none text-ink">
                     Legacy
                   </p>
-                  <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.16em] text-ink-dim">
+                  <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-dim">
                     Spring · XML
                   </p>
                 </div>
@@ -209,7 +209,7 @@ export default function About() {
                   <p className="font-display text-[clamp(1.4rem,3vw,2rem)] font-light leading-none text-ink">
                     Modern
                   </p>
-                  <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.16em] text-gold-bright/70">
+                  <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.16em] text-gold-bright/70">
                     Spring Boot
                   </p>
                 </div>
@@ -223,7 +223,7 @@ export default function About() {
                 <span className="text-ink-dim/30" aria-hidden="true">
                   /
                 </span>
-                <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-ink-dim">
+                <span className="font-mono text-[11px] uppercase tracking-[0.15em] text-ink-dim">
                   SCA · auth design · validation
                 </span>
               </div>
@@ -235,7 +235,7 @@ export default function About() {
 
             <div className="mt-10 flex items-center gap-5">
               <div className="about-rule h-px w-20 origin-left bg-gradient-to-r from-gold/70 to-transparent" />
-              <p className="font-mono text-[8px] uppercase tracking-[0.28em] text-ink-dim/60">
+              <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-ink-dim/60">
                 One request · one accountable system
               </p>
             </div>

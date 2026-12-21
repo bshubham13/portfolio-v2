@@ -52,7 +52,7 @@ export default function Contact() {
             <span className="h-px w-10 bg-gradient-to-r from-gold/60 to-transparent" />
             <span className="eyebrow">Contact</span>
           </div>
-          <p className="flex items-center gap-2 font-mono text-[8px] uppercase tracking-[0.2em] text-signal/75">
+          <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-signal/75">
             <span className="availability-dot" />
             connection open · awaiting payload
           </p>
@@ -84,7 +84,7 @@ export default function Contact() {
                 <span className="flex items-center gap-3">
                   <Mail className="h-4 w-4 text-gold/70" aria-hidden="true" />
                   <span>
-                    <span className="block font-mono text-[7.5px] uppercase tracking-[0.18em] text-ink-dim">
+                    <span className="block font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                       Email
                     </span>
                     <span className="mt-1 block text-[13px] text-ink transition-colors group-hover:text-gold-bright">
@@ -107,7 +107,7 @@ export default function Contact() {
                 <span className="flex items-center gap-3">
                   <Linkedin className="h-4 w-4 text-gold/70" aria-hidden="true" />
                   <span>
-                    <span className="block font-mono text-[7.5px] uppercase tracking-[0.18em] text-ink-dim">
+                    <span className="block font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                       LinkedIn
                     </span>
                     <span className="mt-1 block text-[12.5px] text-ink transition-colors group-hover:text-gold-bright">
@@ -130,7 +130,7 @@ export default function Contact() {
                 <span className="flex items-center gap-3">
                   <Github className="h-4 w-4 text-gold/70" aria-hidden="true" />
                   <span>
-                    <span className="block font-mono text-[7.5px] uppercase tracking-[0.18em] text-ink-dim">
+                    <span className="block font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim">
                       GitHub
                     </span>
                     <span className="mt-1 block text-[12.5px] text-ink transition-colors group-hover:text-gold-bright">
@@ -146,7 +146,7 @@ export default function Contact() {
             </div>
 
             <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
-              <span className="flex items-center gap-2 font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim/70">
+              <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim/70">
                 <MapPin className="h-3 w-3 text-gold/60" aria-hidden="true" />
                 {profile.location} · IST
               </span>
@@ -176,7 +176,7 @@ export default function Contact() {
               <div className="relative">
                 <div className="flex items-center justify-between">
                   <p className="eyebrow">POST /contact</p>
-                  <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim/50">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim/50">
                     no data stored
                   </span>
                 </div>
@@ -191,7 +191,7 @@ export default function Contact() {
                   <div>
                     <label
                       htmlFor="contact-name"
-                      className="mb-2 block font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim"
+                      className="mb-2 block font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim"
                     >
                       Name
                     </label>
@@ -208,7 +208,7 @@ export default function Contact() {
                   <div>
                     <label
                       htmlFor="contact-email"
-                      className="mb-2 block font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim"
+                      className="mb-2 block font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim"
                     >
                       Email
                     </label>
@@ -227,7 +227,7 @@ export default function Contact() {
                 <div className="mt-4">
                   <label
                     htmlFor="contact-message"
-                    className="mb-2 block font-mono text-[8px] uppercase tracking-[0.18em] text-ink-dim"
+                    className="mb-2 block font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim"
                   >
                     Message
                   </label>
@@ -249,7 +249,7 @@ export default function Contact() {
                   <p
                     role="status"
                     aria-live="polite"
-                    className="font-mono text-[8px] uppercase tracking-[0.16em] text-signal/70"
+                    className="font-mono text-[11px] uppercase tracking-[0.16em] text-signal/70"
                   >
                     {status === "opening"
                       ? "opening mail client…"

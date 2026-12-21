@@ -79,7 +79,7 @@ export default function LedgerScene() {
                 </h2>
               </div>
               <div className="flex items-center gap-3 pb-1">
-                <span className="font-mono text-[8px] uppercase tracking-[0.22em] text-ink-dim/60">
+                <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-ink-dim/60">
                   Scroll to move
                 </span>
                 <span className="h-px w-10 bg-gold/40" />
@@ -113,7 +113,7 @@ export default function LedgerScene() {
                     />
                     <span className="eyebrow">PaisaSync classification</span>
                     <span className="h-px flex-1 bg-white/[0.08]" />
-                    <span className="font-mono text-[9px] tracking-[0.2em] text-ink-dim/50">
+                    <span className="font-mono text-[11px] tracking-[0.2em] text-ink-dim/50">
                       {type.index} / 04
                     </span>
                   </div>
@@ -138,7 +138,7 @@ export default function LedgerScene() {
 
                   <div className="mt-12 flex items-center gap-4">
                     <span className="h-px w-16 bg-gradient-to-r from-gold/60 to-transparent" />
-                    <span className="font-mono text-[8px] uppercase tracking-[0.24em] text-ink-dim/50">
+                    <span className="font-mono text-[11px] uppercase tracking-[0.24em] text-ink-dim/50">
                       Integer paise · reconciled
                     </span>
                   </div>
@@ -176,7 +176,7 @@ export default function LedgerScene() {
                   className="h-1.5 w-1.5 rounded-full"
                   style={{ backgroundColor: accents[index] }}
                 />
-                <span className="font-mono text-[8px] text-ink-dim/50">
+                <span className="font-mono text-[11px] text-ink-dim/50">
                   {type.index}
                 </span>
               </div>
